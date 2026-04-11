@@ -1,6 +1,6 @@
 email: demo@hearton.app
 password: 123456
-APK link: https://expo.dev/artifacts/eas/2Lsb4e4DptnHSKLyKkveQW.apk
+APK link: https://expo.dev/artifacts/eas/3icUMggn4LLJT9XxNBQy3B.aab
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
